@@ -1,0 +1,9 @@
+refer/
+
+# Local runtime files
+crown-quest/.server.log
+crown-quest/.server.pid
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
